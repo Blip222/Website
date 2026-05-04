@@ -1,0 +1,42 @@
+body{
+    margin: 0%;
+    padding: 0%;
+}
+
+nav{
+    background-color: black;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+h1{
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+nav ul {
+    color: blue;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+section{
+    background-color: grey;
+    color: white;
+    padding: 2%;
+}
+
+footer{
+background-color: darkblue;
+color: white;
+padding: 20px;
+}

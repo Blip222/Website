@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="CSS/dashboard.css">
+    <link rel="stylesheet" href="CSS/toolbox.css">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+    <script src="JQuery/widgets.js"></script>
+    <script src="JQuery/wier.js"></script>
+    <script src="JQuery/dashboard.js"></script>
+</head>
+
+<body>
+
+
+    <div class="toolBox">
+
+        <div class="widget" data-type="resistor">Resistor
+            <div class="pin pin-left"></div>
+            <div class="pin pin-right"></div>
+        </div>
+        <div class="widget" data-type="led">LED</div>
+        <div class="widget" data-type="battery">Battery</div>
+
+
+    </div>
+    <div class="dashboard">
+        <div class="canvas">
+            <div class="left screen">Left</div>
+            <div class="center screen">Center</div>
+            <div class="right screen">Right</div>
+        </div>
+    </div>
+</body>
+
+</html>

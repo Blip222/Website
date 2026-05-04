@@ -1,0 +1,37 @@
+.toolbox-ghost {
+    position: fixed;
+    pointer-events: none;
+    opacity: 0.7;
+    border-radius: 6px;
+    z-index: 9999;
+}
+
+.toolBox {
+    width: 10vw;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.pin {
+    width: 10px;
+    height: 10px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.pin-left {
+    left: -5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.pin-right {
+    right: -5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Ghost while dragging from toolbox */

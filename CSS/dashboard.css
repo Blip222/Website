@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    font-family: sans-serif;
+}
+
+
+/* Example toolbox widget */
+.widget {
+    width: 80px;
+    height: 80px;
+    background: gray;
+    margin-bottom: 10px;
+    text-align: center;
+    line-height: 80px;
+    border-radius: 6px;
+    cursor: grab;
+    user-select: none;
+}
+
+/* Dashboard scroll area */
+.dashboard {
+    width: 90vw;
+    height: 100vh;
+    background-color: black;
+    overflow: scroll;
+    position: relative;
+    background-image:
+        /*  linear-gradient(#e0e0e0 1px, transparent 1px),
+        linear-gradient(90deg, #e0e0e0 1px, transparent 1px); */
+        linear-gradient(#142fff 1px, transparent 1px),
+        linear-gradient(90deg, #142fff 1px, transparent 1px),
+        linear-gradient(#142fff 2px, transparent 2px),
+        linear-gradient(90deg, #142fff 2px, transparent 2px);
+    background-size: 20px 20px;
+}
+
+/* The actual canvas that gets zoomed */
+.canvas {
+    position: relative;
+    width: 3000px;
+    height: 3000px;
+    transform-origin: 0 0;
+    --zoom: 1;
+    transform: scale(var(--zoom));
+
+}
+
+/* Widgets */
+.screen {
+    position: absolute;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    cursor: move;
+    box-sizing: border-box;
+    border: 1px solid #555;
+    user-select: none;
+    width: 100px;
+    height: 100px;
+}
+
+/* Initial positions (only used for first render) */
+.left {
+    top: 50px;
+    left: 50px;
+}
+
+.center {
+    top: 50px;
+    left: 200px;
+}
+
+.right {
+    top: 50px;
+    left: 350px;
+}
+
+/* Panning cursor */
+.dashboard.panning {
+    cursor: grab;
+}
+
+.dashboard.panning:active {
+    cursor: grabbing;
+}

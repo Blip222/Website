@@ -1,0 +1,7 @@
+.gameList {
+
+    background-color: black;
+    padding: 200px;
+    display:inline-flexbox;
+    flex-direction: row;
+}
